@@ -1,0 +1,267 @@
+*{
+    margin: 0px;
+    padding: 0px
+ }
+
+.body{
+background-color: antiquewhite;
+}
+
+.encabezado{ 
+background-color: rgb(175, 115, 26);
+border: 2px solid black;
+display: flex;
+flex-direction: column;
+align-items: center;
+}
+
+.encabezado img{ 
+width: 99%;
+}
+
+.indexgrid img{ 
+width: 99%;
+} 
+
+.indexgrid{ 
+width: 80%;
+margin: 10px;
+padding: 10px;
+display: flex;
+flex-wrap: nowrap;
+justify-content: center;
+}
+
+h1{ 
+font-size: 40px;
+color: rgb(63, 47, 2);
+text-align: center;
+margin: 30px;
+}   
+ 
+.portada1{ 
+display: inline-flex;  
+justify-content: center;
+background-color: rgba(224, 157, 201, 0.431);
+width: 30rem; 
+margin: 0px;
+padding: 0px;
+border: 2px solid black;
+}
+
+.menu { 
+list-style: none; color: chocolate;
+display: flex;
+flex-direction: row;
+gap: 50px;
+}
+
+.body{ 
+background-color: antiquewhite;
+display: flex;  
+flex-direction: column;
+align-items: center;
+}
+
+.tituloPrincipal{ 
+color: rgb(63, 47, 2); 
+text-align: center;
+font-size: 40px;
+margin: 20px;
+}
+
+.botonindex{
+width: 30%;   
+height: 40px;
+margin: 10px;
+background-color: wheat;
+border: 2px solid black;
+color: rgb(204, 148, 148);
+padding: 5px;
+justify-content: center;
+}  
+
+.listaproductos{
+display: flex;
+flex-wrap: wrap;
+justify-content: space-around;
+}
+
+.card1{
+background-color: rgba(231, 216, 148, 0.781);
+width: 500px;
+border: 2px solid black(236, 236, 236);
+text-align: center;
+margin: 5px;
+}
+
+.card2{ 
+background-color:  rgba(231, 216, 148, 0.781);
+width: 500px; 
+border: 2px solid black(236, 236, 236);
+text-align: center;
+margin: 10px;
+}
+.card3{
+Background-color: rgba(231, 216, 148, 0.781);
+width: 500px; 
+border: 2px solid black(236, 236, 236);
+text-align: center;
+margin: 10px;
+}
+.card4{
+background-color:  rgba(231, 216, 148, 0.781);
+width: 500px; 
+border: 2px solid black(236, 236, 236);
+text-align: center;
+margin: 10px;
+}
+
+.cardsindexpadre{
+display: flex;
+flex-direction: row;
+flex-wrap:wrap;
+justify-content: center;
+}
+
+.cardindextitulo2{
+font-size: 40px;
+color: rgb(63, 47, 2);
+text-align: center;
+margin: 20px;
+padding: 20px;
+}
+
+.cardindex1{
+border: 2px solid black;    
+text-align: center;
+padding: 20px;
+margin: 10px;
+}
+
+.cardindex2{
+border: 2px solid black;    
+text-align: center;
+padding: 20px;
+margin: 10px;
+}
+
+.cardindex3{
+border: 2px solid black;    
+text-align: center;
+padding: 20px;
+margin: 10px;
+}
+
+.cardindex4{
+border: 2px solid black;    
+text-align: center;
+padding: 20px;
+margin: 10px;
+}
+
+
+h3{
+font-size: 25px;
+color: rgb(63, 47, 2);  
+text-align: center;
+margin: 30px;
+padding: 20px;
+}
+
+
+.producto1{ 
+background-color: rgba(224, 157, 201, 0.431);
+width: 30%; 
+border: 2px solid black;
+padding: 20px;
+text-align: center;
+}
+
+.producto2{ 
+background-color: rgba(224, 157, 201, 0.431);
+width: 30%;
+border: 2px solid black;
+padding: 20px;
+text-align: center;
+}
+
+
+.producto3{ 
+background-color: rgba(224, 157, 201, 0.431);
+width: 30%; 
+border: 2px solid black;
+padding: 10px;
+}
+
+
+.producto4{ 
+background-color: rgba(224, 157, 201, 0.431);
+width: 30%; 
+border: 2px solid black;
+padding: 20px;
+text-align: center;
+}
+
+
+.listaproductos{
+display: flex;
+flex-wrap: nowrap;
+justify-content: space-around;    
+gap: 50px;
+margin: 10px;
+
+}
+
+.infotitle{ 
+text-align: center;
+margin: 20px;
+font-size: 25px;
+}
+
+.listacompras2{ 
+list-style: inside;
+text-align: left;
+margin: 20px;
+}
+ 
+.carousel-inner{
+height: 400px;
+display: flex;
+align-items: center;
+justify-content: center;   
+margin: 40px; 
+}
+
+.titleofertas{
+font-size: 50px; 
+text-align: center;
+color: rgb(63, 47, 2);
+margin: 30px;
+padding: 40px;
+}
+
+.ofertastext{
+font-size: 25px; 
+color: rgb(114, 89, 20);
+text-align: center; 
+margin: 30px;
+padding: 20px;
+}
+
+.carouselExampleIndicatorsburonton{
+background-color: black;
+height: 50px;
+}
+
+.padrefooter{
+display: flex;
+align-content: flex-end;
+}
+
+.iconosredes{
+height:50px;
+display: flex;
+flex-direction:row-reverse;
+justify-content: center;
+margin: 20px;}   
